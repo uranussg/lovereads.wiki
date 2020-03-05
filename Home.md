@@ -1,5 +1,5 @@
 Welcome to the willread wiki!
-# WillRead Design Documents
+# LoveReads Design Documents
 * [MVP List](https://github.com/uranussg/lovereads/wiki/MVP)
 * [Schema](https://github.com/uranussg/lovereads/wiki/schema)
 * [State Shape](https://github.com/uranussg/lovereads/wiki/state-shape)
