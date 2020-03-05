@@ -6,4 +6,4 @@ Welcome to the willread wiki!
 * [Frontend Routes](https://github.com/uranussg/lovereads/wiki/frontend-routes)
 * [Backend Routes](https://github.com/uranussg/lovereads/wiki/backend-routes)
 
-lovereads.herokuapp.com
+[Love Reads](lovereads.herokuapp.com)
